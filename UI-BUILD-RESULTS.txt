@@ -1,0 +1,70 @@
+{
+  "source_sha256": "48f34324f6cf5dfd4daaf5e35f30f8d944ebe5ee446142766f580304fbe40789",
+  "native_sdl_event_loop": "PASS",
+  "scene_selection": "keyboard and mouse",
+  "weyl_and_ergoregion_toggle": "PASS",
+  "paused_single_step_affine": 0.02,
+  "photon_energy_multiplier": 1.5,
+  "photon_local_speed": 1,
+  "csv_export": "PASS: 6 finite rows, 3 photons initial and final",
+  "bmp_screenshot": "PASS",
+  "clean_quit": "PASS",
+  "cli_checks": {
+    "CLI scale argument order": "passed",
+    "rho zero": {
+      "return_code": 2,
+      "status": "rejected; start requires rho>0",
+      "tested_source_sha256": "48f34324f6cf5dfd4daaf5e35f30f8d944ebe5ee446142766f580304fbe40789",
+      "stdout": "scenario=custom animation_affine=0\n0 W\u0142asna cz\u0105stka status=invalid affine=0 t_coordinate=0 rho=0 z=0.6 E=0 Lpsi=0 Lphi=0 local_v=0 max_normalized_constraint=0 max_abs_constraint=0 accepted=0 rejected=0",
+      "stderr": ""
+    },
+    "negative rho": {
+      "return_code": 2,
+      "status": "rejected"
+    },
+    "massive at c": {
+      "return_code": 2,
+      "status": "rejected"
+    },
+    "massive above c": {
+      "return_code": 2,
+      "status": "rejected"
+    },
+    "nonfinite": {
+      "return_code": 1,
+      "status": "rejected"
+    },
+    "zero null direction": {
+      "return_code": 2,
+      "status": "rejected"
+    },
+    "negative duration": {
+      "return_code": 1,
+      "status": "rejected"
+    },
+    "invalid kappas": {
+      "return_code": 1,
+      "status": "rejected"
+    },
+    "photon normalization": {
+      "local_speed": 0.9999999999999999,
+      "kappa": 0.0
+    },
+    "photon initial energy scale": {
+      "E_ratio": 2.9999999999999996
+    }
+  },
+  "windows_compile": "PASS GCC14.2 x64, zero warnings",
+  "windows_exe_bytes": 1274855,
+  "windows_exe_sha256": "543177621f6d73bcafc9c6895444e38fad60e4978523ac84a404e6c161d924d7",
+  "windows_imports": [
+    "DLL Name: KERNEL32.dll",
+    "DLL Name: msvcrt.dll",
+    "DLL Name: SDL3.dll"
+  ],
+  "windows_runtime_test": "NOT RUN",
+  "linux_test_surface": "SDL dummy window + software renderer; no real desktop/GPU",
+  "native_sdl_event_loop_tested_source_sha256": "29e9d65fcfd42177c77175f95083e7a4e2f97829ac1e112363382b39d0fd6c3d",
+  "native_sdl_event_loop_scope": "Full SDL event-loop smoke test on previous source; current source only changes rejection of rho<=0 before initialization.",
+  "previous_cli_suite_tested_native_binary": "Pre-final edge-case executable; current rho=0 targeted check recorded separately."
+}

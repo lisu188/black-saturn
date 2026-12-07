@@ -1,0 +1,31 @@
+PASS Minkowski timelike Cartesian line error=9.72555369572e-14
+PASS Minkowski massive proper time error=1.04805053525e-13
+PASS Minkowski null Cartesian line error=8.8906659812e-13
+PASS Minkowski null affine time error=0
+PASS Tangherlini exact radial timelike error=2.22044604925e-14
+PASS Tangherlini exact radial null error=2.48245868306e-13
+PASS Tangherlini null local speed and blueshift error=7.88258347484e-14
+PASS Tangherlini photon sphere r=sqrt(2mu) error=0
+PASS Reject massive speed c and zero photon direction error=0
+PASS Distinguish horizon rod and coordinate axis error=0
+ANALYTIC RESULT 10/10 passed
+PASS metric Lorentz signature and finite exterior: 1
+PASS metric covariant inverse identity: 5.94413407384e-13
+PASS metric canonical determinant: 4.4497738827e-13
+PASS metric automatic derivatives vs independent differences: 9.61934277529e-10
+PASS metric reduced vacuum matrix equations: 8.80358400495e-12
+PASS metric vacuum conformal factor equations: 4.32349848012e-16
+PASS metric regular axes without conical defect: 1.51310199925e-08
+PASS metric null horizon generators and angular velocities: 7.06523388683e-08
+PASS metric asymptotically flat normalization: 0.0002120638177
+PASS metric source rotation reflection: 0
+PASS metric finite metric across ergosurface: 4.13561625382e-17
+PASS metric axis limits distinguished from horizons: 1
+METRIC RESULT 12/12 passed
+PASS all GR scenarios: finite normalized trajectories and clean terminal states
+PASS stable orbit, frame dragging, both horizons, axis and photon threshold outcomes
+PASS all GR trajectories: normalized mass-shell residual < 1e-6
+PASS future timelike and null local velocities
+PASS independent timestep and tolerance refinement
+SCENARIO RESULT 5/5 passed; particles=28 worst_normalized_constraint=4.086623511e-08 refinement_difference=6.47588649372e-11
+GR OVERALL PASS

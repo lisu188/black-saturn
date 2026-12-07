@@ -1,0 +1,13 @@
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+/.idea/
+/.vscode/
+CMakeUserPresets.json
+*.exe
+*.dll
+*.so
+*.dylib
+*.bmp
+*.csv
